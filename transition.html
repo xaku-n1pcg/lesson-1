@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        flex-direction: column;
+      }
+      .title {
+        text-align: center;
+        background-color: green;
+        padding: 10px 0;
+      }
+      .imgContainer {
+        display: flex;
+        flex-direction: row;
+        height: 300px;
+      }
+      .img {
+        display: flex;
+        background-image: url("https://letsenhance.io/static/73136da51c245e80edc6ccfe44888a99/396e9/MainBefore.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100%;
+        flex-grow: 1;
+        align-items: end;
+        padding-bottom: 10px;
+      }
+      .descContainer {
+        width: 100%;
+        background-color: aqua;
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.5s;
+        height: 20px;
+      }
+      .desc {
+        display: none;
+      }
+      .img:hover .desc {
+        display: block;
+      }
+
+      .img:hover .descContainer {
+        height: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title">We are the best team in the league.</div>
+
+      <div class="imgContainer">
+        <div class="img">
+          <div class="descContainer">
+            <span class="name">peter</span>
+            <span class="desc">peter</span>
+          </div>
+        </div>
+        <div class="img">
+          <div class="descContainer">
+            <span class="name">peter</span>
+            <span class="desc">peter</span>
+          </div>
+        </div>
+        <div class="img">
+          <div class="descContainer">
+            <span class="name">peter</span>
+            <span class="desc">peter</span>
+          </div>
+        </div>
+        <div class="img">
+          <div class="descContainer">
+            <span class="name">peter</span>
+            <span class="desc">peter</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
